@@ -3,7 +3,7 @@ from dataclasses import replace
 import pytest
 
 from app.domain import call_planner, i18n, recommender
-from app.domain.catalog import resolve
+from app.domain.catalog import mentioned, resolve
 from app.domain.order import OrderState
 from app.domain.quantity import parse_quantity
 
@@ -162,3 +162,11 @@ def test_quantity_said_or_accepted(context, suggested):
 ])
 def test_detect_switch(text, current, expected):
     assert i18n.detect_switch(text, current) == expected
+
+
+@pytest.mark.parametrize("lang", sorted(i18n.STRINGS))
+def test_greeting_discloses_automated_recorded_call(repo, lang):
+    greeting = i18n.t(lang, "greet", distributor="Shree Balaji Distributors", shop="Modern Kirana Store")
+    assert "automated call" in greeting
+    # The greeting must not look like it names a product, or the cart's said-it-or-no-order rule weakens.
+    assert not mentioned(repo, greeting)

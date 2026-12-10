@@ -82,7 +82,7 @@ COMPLIANCE = [
     "TCCCPR Third Amendment (reported dated 18 Sep 2026, commencement unconfirmed) reportedly acts on 3 unique "
     "complaints in 10 days for AI-flagged numbers. Check the gazette text before the pilot.",
     "Recorded onboarding consent, recording disclosure and purpose limits under DPDP; instant opt-out across all numbers.",
-    "To add before production: the greeting must say the call is automated and recorded.",
+    "Done in the prototype: every greeting says the call is automated and recorded, in the retailer's language.",
 ]
 
 ROADMAP = [

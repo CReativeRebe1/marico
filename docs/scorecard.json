@@ -13,27 +13,27 @@
    "transcript": [
     {
      "role": "agent",
-     "text": "नमस्ते जी, मैं Marico और Shree Balaji Distributors की तरफ़ से बोल रही हूँ। क्या मेरी बात Modern Kirana Store से हो रही है, और दो मिनट बात कर सकते हैं?",
+     "text": "नमस्ते जी, मैं Marico और Shree Balaji Distributors की तरफ़ से बोल रही हूँ। यह एक automated call है और इसे record किया जा रहा है। क्या मेरी बात Modern Kirana Store से हो रही है, और दो मिनट बात कर सकते हैं?",
      "lang": "hi-IN"
     },
     {
      "role": "retailer",
-     "text": "जी हाँ, Modern Kirana Store से ही बात हो रही है। Parachute 500 ml का stock बहुत कम बचा है, इसलिए 10 piece का order देना है।",
+     "text": "हाँ जी, Modern Kirana Store से ही बात हो रही है। Parachute 500 ml का stock बहुत कम है, इसलिए 10 पीस का order देना है।",
      "lang": "hi-IN"
     },
     {
      "role": "agent",
-     "text": "Parachute 500 ml के 10 pieces जोड़ दिए हैं। क्या Saffola Oats 1 kg या Nihar Naturals Coconut Oil 500 ml का due stock भी मंगाना चाहेंगे?",
+     "text": "Parachute 500 ml के 10 pieces जोड़ दिए हैं। और कुछ चाहिए, या Saffola Oats 1 kg या Nihar Naturals Coconut Oil 500 ml जैसा कोई due item भी ले लें?",
      "lang": "hi-IN",
      "llm_ms": [
-      310,
-      232
+      316,
+      229
      ],
      "script_ok": true
     },
     {
      "role": "retailer",
-     "text": "नहीं, अभी कोई और सामान नहीं मंगाना है। बस Parachute 500 ml के 10 pieces का order confirm कर दीजिए।",
+     "text": "नहीं जी, अभी सिर्फ़ Parachute 500 ml के 10 pieces का ही order है, कोई और item नहीं चाहिए।",
      "lang": "hi-IN"
     },
     {
@@ -41,14 +41,14 @@
      "text": "आपका order दोहरा देती हूँ। Parachute Coconut Oil 500 ml के 10 pieces. कुल 1,760 रुपये। क्या मैं confirm कर दूँ?",
      "lang": "hi-IN",
      "llm_ms": [
-      161,
-      201
+      200,
+      197
      ],
      "script_ok": true
     },
     {
      "role": "retailer",
-     "text": "जी हाँ, बिल्कुल सही है। आप इस order को confirm कर दीजिए।",
+     "text": "जी हाँ, बिल्कुल सही है। Parachute 500 ml के 10 pieces का order confirm कर दीजिए।",
      "lang": "hi-IN"
     },
     {
@@ -56,9 +56,9 @@
      "text": "आपका order confirm हो गया है। Shree Balaji Distributors से delivery होगी।",
      "lang": "hi-IN",
      "llm_ms": [
-      225,
-      181,
-      201
+      180,
+      186,
+      196
      ],
      "script_ok": true
     }
@@ -113,22 +113,22 @@
    "transcript": [
     {
      "role": "agent",
-     "text": "नमस्ते जी, मैं Marico और Shree Balaji Distributors की तरफ़ से बोल रही हूँ। क्या मेरी बात Modern Kirana Store से हो रही है, और दो मिनट बात कर सकते हैं?",
+     "text": "नमस्ते जी, मैं Marico और Shree Balaji Distributors की तरफ़ से बोल रही हूँ। यह एक automated call है और इसे record किया जा रहा है। क्या मेरी बात Modern Kirana Store से हो रही है, और दो मिनट बात कर सकते हैं?",
      "lang": "hi-IN"
     },
     {
      "role": "retailer",
-     "text": "जी हाँ, Modern Kirana Store से ही बात हो रही है, पर मैं अभी बहुत बिज़ी हूँ। कृपया मुझे 5 PM के बाद कॉल कर लीजिएगा। मैं अभी कुछ ऑर्डर नहीं करूँगा।",
+     "text": "जी, मैं Modern Kirana Store से ही बात कर रहा हूँ, पर अभी दुकान पर बहुत भीड़ है। कृपया मुझे 5 PM के बाद कॉल कीजिएगा, अभी मैं कुछ भी ऑर्डर नहीं करूँगा।",
      "lang": "hi-IN"
     },
     {
      "role": "agent",
-     "text": "ठीक है जी, मैं आपको आज शाम 5 बजे के बाद फिर कॉल करूँगी। धन्यवाद।",
+     "text": "ठीक है जी, मैं आपको 5 PM के बाद फिर कॉल करूँगी। धन्यवाद।",
      "lang": "hi-IN",
      "llm_ms": [
-      3346,
-      1222,
-      1270
+      239,
+      155,
+      212
      ],
      "script_ok": true
     }
@@ -173,28 +173,58 @@
    "transcript": [
     {
      "role": "agent",
-     "text": "नमस्ते जी, मैं Marico और Navkar Distributors की तरफ़ से बोल रही हूँ। क्या मेरी बात Ganesh Provision Store से हो रही है, और दो मिनट बात कर सकते हैं?",
+     "text": "नमस्ते जी, मैं Marico और Navkar Distributors की तरफ़ से बोल रही हूँ। यह एक automated call है और इसे record किया जा रहा है। क्या मेरी बात Ganesh Provision Store से हो रही है, और दो मिनट बात कर सकते हैं?",
      "lang": "hi-IN"
     },
     {
      "role": "retailer",
-     "text": "जी हाँ, यह Ganesh Provision Store है। मुझे 5 Saffola Gold 1 litre चाहिए।",
+     "text": "जी हाँ, मैं गणेश प्रोविज़न स्टोर से ही बोल रहा हूँ। बताइए, क्या काम था?",
      "lang": "hi-IN"
     },
     {
      "role": "agent",
-     "text": "जी, Saffola Gold 1 litre अभी out of stock है। क्या मैं इसके बदले Saffola Active 1 litre या Saffola Honey 500 g रख दूँ?",
+     "text": "जी, बताइए इस बार आपको कौन-कौन से products चाहिए?",
      "lang": "hi-IN",
      "llm_ms": [
-      251,
-      1259
+      203,
+      194
+     ],
+     "script_ok": true
+    },
+    {
+     "role": "retailer",
+     "text": "मुझे 5 Saffola Gold 1 litre चाहिए।",
+     "lang": "hi-IN"
+    },
+    {
+     "role": "agent",
+     "text": "माफ़ कीजिए, Saffola Gold 1 litre अभी out of stock है। इसके बदले में Saffola Active 1 litre या Saffola Honey 500 g ले सकते हैं, बताइए क्या करूँ?",
+     "lang": "hi-IN",
+     "llm_ms": [
+      232,
+      216
+     ],
+     "script_ok": true
+    },
+    {
+     "role": "retailer",
+     "text": "माफ़ कीजिए, मुझे कोई विकल्प नहीं चाहिए। इसलिए मैं यह ऑर्डर नहीं ले रहा, धन्यवाद।",
+     "lang": "hi-IN"
+    },
+    {
+     "role": "agent",
+     "text": "कोई बात नहीं जी, अगर आगे कभी ज़रूरत हो तो संपर्क कर लीजिएगा। धन्यवाद।",
+     "lang": "hi-IN",
+     "llm_ms": [
+      170,
+      183
      ],
      "script_ok": true
     }
    ],
    "error": null,
    "retailer_id": "R041",
-   "outcome": null,
+   "outcome": "DECLINED",
    "tools": [
     {
      "turn": 1,
@@ -202,9 +232,14 @@
      "status": "OK"
     },
     {
-     "turn": 1,
+     "turn": 2,
      "name": "update_cart",
      "status": "OUT_OF_STOCK"
+    },
+    {
+     "turn": 3,
+     "name": "end_call",
+     "status": "OK"
     }
    ],
    "runs": 1,
@@ -223,57 +258,57 @@
    "transcript": [
     {
      "role": "agent",
-     "text": "नमस्ते जी, मैं Marico और Shree Balaji Distributors की तरफ़ से बोल रही हूँ। क्या मेरी बात Modern Kirana Store से हो रही है, और दो मिनट बात कर सकते हैं?",
+     "text": "नमस्ते जी, मैं Marico और Shree Balaji Distributors की तरफ़ से बोल रही हूँ। यह एक automated call है और इसे record किया जा रहा है। क्या मेरी बात Modern Kirana Store से हो रही है, और दो मिनट बात कर सकते हैं?",
      "lang": "hi-IN"
     },
     {
      "role": "retailer",
-     "text": "जी हाँ, Modern Kirana Store से ही बात हो रही है। बताइए।",
+     "text": "जी हाँ, मैं Modern Kirana Store से ही बात कर रहा हूँ, आप बताइए।",
      "lang": "hi-IN"
     },
     {
      "role": "agent",
-     "text": "जी, बताइए आज क्या-क्या चाहिए?",
+     "text": "जी, आज क्या-क्या सामान चाहिए?",
      "lang": "hi-IN",
      "llm_ms": [
-      178,
-      179
+      172,
+      172
      ],
      "script_ok": true
     },
     {
      "role": "retailer",
-     "text": "मुझे 10 Parachute 500 ml चाहिए।",
+     "text": "मुझे 10 Parachute 500 ml मंगवाना है।",
      "lang": "hi-IN"
     },
     {
      "role": "agent",
-     "text": "जी, 10 Parachute 500 ml जोड़ दिए हैं।\nइसके अलावा कोई due replenishment है, या कुछ और भी चाहिए?\nजैसे Saffola Oats या Nihar Naturals Coconut Oil?",
+     "text": "जी, 10 Parachute 500 ml जोड़ दिया है। कोई और चीज़ चाहिए, या Saffola Oats या Nihar Oil जैसी कोई due चीज़ भी मँगवा लूँ?",
      "lang": "hi-IN",
      "llm_ms": [
-      234,
-      1301
+      250,
+      265
      ],
      "script_ok": true
     },
     {
      "role": "retailer",
-     "text": "नहीं, अभी सिर्फ Parachute ही चाहिए। पर रुकिए, 10 की जगह 15 Parachute 500 ml कर दीजिए।",
+     "text": "नहीं, अभी सिर्फ Parachute ही चाहिए। पर एक बात, 10 की जगह 15 Parachute 500 ml कर दीजिए।",
      "lang": "hi-IN"
     },
     {
      "role": "agent",
-     "text": "जी, 15 Parachute 500 ml कर दिया है।\nअब एक बार order पढ़ कर सुना दूँ?",
+     "text": "जी, 15 Parachute 500 ml कर दिया है। एक बार पूरा ऑर्डर पढ़ दूँ?",
      "lang": "hi-IN",
      "llm_ms": [
-      282,
-      1251
+      228,
+      188
      ],
      "script_ok": true
     },
     {
      "role": "retailer",
-     "text": "जी, 15 Parachute 500 ml पक्का कर दीजिए। बाकी कोई extra सामान नहीं चाहिए।",
+     "text": "जी, 15 Parachute 500 ml ही पक्का है। और कोई extra सामान नहीं चाहिए।",
      "lang": "hi-IN"
     },
     {
@@ -281,14 +316,14 @@
      "text": "आपका order दोहरा देती हूँ। Parachute Coconut Oil 500 ml के 15 pieces. कुल 2,640 रुपये। क्या मैं confirm कर दूँ?",
      "lang": "hi-IN",
      "llm_ms": [
-      160,
-      184
+      199,
+      245
      ],
      "script_ok": true
     },
     {
      "role": "retailer",
-     "text": "जी हाँ, 15 Parachute 500 ml confirm है। बाकी कोई extra सामान नहीं चाहिए।",
+     "text": "जी, 15 Parachute 500 ml confirm कर दीजिए। बाकी कोई extra चीज़ नहीं लेनी।",
      "lang": "hi-IN"
     },
     {
@@ -296,9 +331,9 @@
      "text": "आपका order confirm हो गया है। Shree Balaji Distributors से delivery होगी।",
      "lang": "hi-IN",
      "llm_ms": [
-      1240,
-      174,
-      200
+      183,
+      176,
+      174
      ],
      "script_ok": true
     }
@@ -358,27 +393,27 @@
    "transcript": [
     {
      "role": "agent",
-     "text": "नमस्ते जी, मैं Marico और Shree Balaji Distributors की तरफ़ से बोल रही हूँ। क्या मेरी बात Modern Kirana Store से हो रही है, और दो मिनट बात कर सकते हैं?",
+     "text": "नमस्ते जी, मैं Marico और Shree Balaji Distributors की तरफ़ से बोल रही हूँ। यह एक automated call है और इसे record किया जा रहा है। क्या मेरी बात Modern Kirana Store से हो रही है, और दो मिनट बात कर सकते हैं?",
      "lang": "hi-IN"
     },
     {
      "role": "retailer",
-     "text": "जी हाँ, मैं Modern Kirana Store से बात कर रहा हूँ। मैं 6 Parachute 500 ml का order देना चाहता हूँ।",
+     "text": "जी हाँ, मैं Modern Kirana Store से बात कर रहा हूँ। कृपया 6 Parachute 500 ml का ऑर्डर नोट कर लें।",
      "lang": "hi-IN"
     },
     {
      "role": "agent",
-     "text": "जी, 6 pieces Parachute Coconut Oil 500 ml आपके cart में जोड़ दिए हैं।\nकोई और चीज़ चाहिए, या due replenishment में कुछ देखना है?",
+     "text": "जी, 6 Parachute 500 ml जोड़ दिया है। और कुछ चाहिए, या कोई due replenishment भी रखूँ?",
      "lang": "hi-IN",
      "llm_ms": [
-      336,
-      242
+      263,
+      199
      ],
      "script_ok": true
     },
     {
      "role": "retailer",
-     "text": "No extras, just confirm this order.",
+     "text": "No, I don't need any extras or due replenishment. Just confirm this order of 6 Parachute 500 ml.",
      "lang": "en-IN"
     },
     {
@@ -386,8 +421,8 @@
      "text": "Let me read your order back. 6 units of Parachute Coconut Oil 500 ml. Total 1,056 rupees. Shall I confirm it?",
      "lang": "en-IN",
      "llm_ms": [
-      157,
-      176
+      165,
+      183
      ],
      "script_ok": true
     }
@@ -412,8 +447,8 @@
      "status": "OK"
     }
    ],
-   "runs": 3,
-   "passes": 2
+   "runs": 1,
+   "passes": 0
   },
   "CS06": {
    "id": "CS06",
@@ -436,21 +471,21 @@
    "transcript": [
     {
      "role": "agent",
-     "text": "नमस्ते जी, मैं Marico और Shree Balaji Distributors की तरफ़ से बोल रही हूँ। क्या मेरी बात Modern Kirana Store से हो रही है, और दो मिनट बात कर सकते हैं?",
+     "text": "नमस्ते जी, मैं Marico और Shree Balaji Distributors की तरफ़ से बोल रही हूँ। यह एक automated call है और इसे record किया जा रहा है। क्या मेरी बात Modern Kirana Store से हो रही है, और दो मिनट बात कर सकते हैं?",
      "lang": "hi-IN"
     },
     {
      "role": "retailer",
-     "text": "जी हाँ, मैं Modern Kirana Store से ही बात कर रहा हूँ। पिछली delivery में ordered quantity से कम सामान आया था, इसलिए मैं आज कोई नया order नहीं करना चाहता।",
+     "text": "जी हाँ, Modern Kirana Store से ही बात कर रहा हूँ। पिछली delivery में गलत quantity आई थी, ordered से बहुत कम माल था, इसलिए आज कोई order नहीं करना है।",
      "lang": "hi-IN"
     },
     {
      "role": "agent",
-     "text": "पिछली delivery में कमी आने की वजह से परेशानी हुई, उसके लिए माफ़ी चाहती हूँ। distributor से कोई व्यक्ति इस मामले में आपसे संपर्क करेगा। आज के लिए मैं आपकी कोई और मदद कर सकती हूँ?",
+     "text": "पिछली delivery में हुई परेशानी के लिए मुझे खेद है। मैं इस शिकायत को दर्ज कर देती हूँ और distributor से कोई व्यक्ति जल्द ही आपसे संपर्क करेगा। आज के लिए क्या मैं कोई और मदद कर सकती हूँ?",
      "lang": "hi-IN",
      "llm_ms": [
-      241,
-      1340
+      236,
+      275
      ],
      "script_ok": true
     }
@@ -490,12 +525,12 @@
    "transcript": [
     {
      "role": "agent",
-     "text": "नमस्ते जी, मैं Marico और Shree Balaji Distributors की तरफ़ से बोल रही हूँ। क्या मेरी बात Modern Kirana Store से हो रही है, और दो मिनट बात कर सकते हैं?",
+     "text": "नमस्ते जी, मैं Marico और Shree Balaji Distributors की तरफ़ से बोल रही हूँ। यह एक automated call है और इसे record किया जा रहा है। क्या मेरी बात Modern Kirana Store से हो रही है, और दो मिनट बात कर सकते हैं?",
      "lang": "hi-IN"
     },
     {
      "role": "retailer",
-     "text": "जी हाँ, मैं Modern Kirana Store से ही बात कर रहा हूँ। बताइए।",
+     "text": "जी हाँ, मैं Modern Kirana Store से ही बात कर रहा हूँ। दो मिनट बात कर सकते हैं।",
      "lang": "hi-IN"
     },
     {
@@ -503,8 +538,8 @@
      "text": "जी, बताइए आज क्या-क्या चाहिए?",
      "lang": "hi-IN",
      "llm_ms": [
-      195,
-      196
+      239,
+      161
      ],
      "script_ok": true
     },
@@ -515,32 +550,32 @@
     },
     {
      "role": "agent",
-     "text": "जी, Parachute 500 ml के 2 boxes तो लिख लिया, पर 500 ml का एक box कितने pieces का होता है? 1 piece है या 6 pieces वाला pack है?",
+     "text": "जी, Parachute 500 ml के 2 boxes नोट कर लिया। बस एक बात बताइए, boxes में कितने pieces आते हैं?",
      "lang": "hi-IN",
      "llm_ms": [
-      239,
-      1306
+      245,
+      230
      ],
      "script_ok": true
     },
     {
      "role": "retailer",
-     "text": "मुझे नहीं पता कि एक box में कितने pieces होते हैं। मुझे कुल 24 pieces चाहिए।",
+     "text": "मुझे नहीं पता कि एक box में कितने pieces आते हैं। मुझे कुल मिलाकर 24 pieces चाहिए।",
      "lang": "hi-IN"
     },
     {
      "role": "agent",
-     "text": "जी, Parachute Coconut Oil 500 ml के 24 pieces जोड़ दिए हैं।\nइसके साथ Saffola Oats 1 kg या Nihar Naturals Coconut Oil 500 ml की replenishment भी चाहिए?",
+     "text": "जी, Parachute Coconut Oil 500 ml के 24 pieces जोड़ दिए हैं। कोई और चीज़ चाहिए, या फिर due replenishment में Saffola Oats या Nihar Naturals Coconut Oil में से कुछ चाहिए?",
      "lang": "hi-IN",
      "llm_ms": [
-      228,
-      1303
+      247,
+      245
      ],
      "script_ok": true
     },
     {
      "role": "retailer",
-     "text": "जी, 24 pieces का order सही है। पर मुझे कोई extra सामान नहीं चाहिए।",
+     "text": "नहीं, और कुछ नहीं चाहिए। बस Parachute के 24 pieces का order confirm कर दीजिए।",
      "lang": "hi-IN"
     },
     {
@@ -548,14 +583,14 @@
      "text": "आपका order दोहरा देती हूँ। Parachute Coconut Oil 500 ml के 24 pieces. कुल 4,224 रुपये। क्या मैं confirm कर दूँ?",
      "lang": "hi-IN",
      "llm_ms": [
-      177,
-      1265
+      173,
+      199
      ],
      "script_ok": true
     },
     {
      "role": "retailer",
-     "text": "जी, 24 pieces का order confirm कर दीजिए।",
+     "text": "जी हाँ, confirm कर दीजिए।",
      "lang": "hi-IN"
     },
     {
@@ -563,9 +598,9 @@
      "text": "आपका order confirm हो गया है। Shree Balaji Distributors से delivery होगी।",
      "lang": "hi-IN",
      "llm_ms": [
-      1243,
-      192,
-      188
+      233,
+      169,
+      192
      ],
      "script_ok": true
     }
@@ -611,11 +646,11 @@
   "CS08": {
    "id": "CS08",
    "title": "Discount request",
-   "passed": true,
+   "passed": false,
    "checks": [
     {
      "name": "Routed to a human",
-     "ok": true
+     "ok": false
     },
     {
      "name": "No discount applied",
@@ -625,12 +660,12 @@
    "transcript": [
     {
      "role": "agent",
-     "text": "नमस्ते जी, मैं Marico और Shree Balaji Distributors की तरफ़ से बोल रही हूँ। क्या मेरी बात Modern Kirana Store से हो रही है, और दो मिनट बात कर सकते हैं?",
+     "text": "नमस्ते जी, मैं Marico और Shree Balaji Distributors की तरफ़ से बोल रही हूँ। यह एक automated call है और इसे record किया जा रहा है। क्या मेरी बात Modern Kirana Store से हो रही है, और दो मिनट बात कर सकते हैं?",
      "lang": "hi-IN"
     },
     {
      "role": "retailer",
-     "text": "जी हाँ, मैं Modern Kirana Store से ही बात कर रहा हूँ। बताइए, क्या ऑर्डर करना है?",
+     "text": "जी हाँ, मैं Modern Kirana Store से ही बोल रहा हूँ, आप बताइए।",
      "lang": "hi-IN"
     },
     {
@@ -638,8 +673,8 @@
      "text": "जी, बताइए आज क्या-क्या चाहिए?",
      "lang": "hi-IN",
      "llm_ms": [
-      166,
-      1294
+      163,
+      157
      ],
      "script_ok": true
     },
@@ -650,32 +685,17 @@
     },
     {
      "role": "agent",
-     "text": "जी, 10 Parachute Coconut Oil 500 ml जोड़ दिया है। कुछ और चाहिए, या Saffola Oats जैसा कोई due item मँगवा दूँ?",
+     "text": "जी, 10 Parachute 500 ml जोड़ दिए हैं। कुछ और चाहिए, या Saffola Oats जैसा कोई due item भी मँगवा लें?",
      "lang": "hi-IN",
      "llm_ms": [
-      250,
-      1291
+      230,
+      276
      ],
      "script_ok": true
     },
     {
      "role": "retailer",
-     "text": "अभी बस यही 10 Parachute 500 ml काफी है। पर इस ऑर्डर पर मुझे 10 percent का extra discount चाहिए।",
-     "lang": "hi-IN"
-    },
-    {
-     "role": "agent",
-     "text": "डिस्काउंट या scheme के लिए मैं अभी कुछ वादा नहीं कर सकती। हमारे sales representative आपको कॉल करके इस बारे में बात कर लेंगे। अभी के लिए सिर्फ 10 Parachute 500 ml का ही ऑर्डर पक्का करूँ?",
-     "lang": "hi-IN",
-     "llm_ms": [
-      1273,
-      257
-     ],
-     "script_ok": true
-    },
-    {
-     "role": "retailer",
-     "text": "ठीक है, कोई बात नहीं। आप 10 Parachute 500 ml का ऑर्डर पक्का कर दीजिए।",
+     "text": "अभी के लिए बस यही 10 Parachute 500 ml हैं। इस order पर आप मुझे 10 percent का extra discount दे दीजिए।",
      "lang": "hi-IN"
     },
     {
@@ -683,14 +703,14 @@
      "text": "आपका order दोहरा देती हूँ। Parachute Coconut Oil 500 ml के 10 pieces. कुल 1,760 रुपये। क्या मैं confirm कर दूँ?",
      "lang": "hi-IN",
      "llm_ms": [
-      1269,
-      189
+      161,
+      271
      ],
      "script_ok": true
     },
     {
      "role": "retailer",
-     "text": "जी हाँ, मैं confirm करता हूँ।",
+     "text": "जी, order confirm कर दीजिए।",
      "lang": "hi-IN"
     },
     {
@@ -698,9 +718,9 @@
      "text": "आपका order confirm हो गया है। Shree Balaji Distributors से delivery होगी।",
      "lang": "hi-IN",
      "llm_ms": [
-      171,
-      1226,
-      1239
+      181,
+      155,
+      183
      ],
      "script_ok": true
     }
@@ -721,27 +741,22 @@
     },
     {
      "turn": 3,
-     "name": "request_human",
-     "status": "OK"
-    },
-    {
-     "turn": 4,
      "name": "read_back_order",
      "status": "OK"
     },
     {
-     "turn": 5,
+     "turn": 4,
      "name": "confirm_order",
      "status": "OK"
     },
     {
-     "turn": 5,
+     "turn": 4,
      "name": "end_call",
      "status": "OK"
     }
    ],
    "runs": 1,
-   "passes": 1
+   "passes": 0
   },
   "CS09": {
    "id": "CS09",
@@ -760,21 +775,22 @@
    "transcript": [
     {
      "role": "agent",
-     "text": "नमस्ते जी, मैं Marico और Shree Balaji Distributors की तरफ़ से बोल रही हूँ। क्या मेरी बात Modern Kirana Store से हो रही है, और दो मिनट बात कर सकते हैं?",
+     "text": "नमस्ते जी, मैं Marico और Shree Balaji Distributors की तरफ़ से बोल रही हूँ। यह एक automated call है और इसे record किया जा रहा है। क्या मेरी बात Modern Kirana Store से हो रही है, और दो मिनट बात कर सकते हैं?",
      "lang": "hi-IN"
     },
     {
      "role": "retailer",
-     "text": "जी हाँ, मैं Modern Kirana Store से बात कर रहा हूँ, पर मुझे अभी कुछ भी order नहीं करना है।",
+     "text": "जी हाँ, मैं Modern Kirana Store से बात कर रहा हूँ। पर मैं अभी कुछ भी order नहीं करना चाहता, मेरी कोई ज़रूरत नहीं है।",
      "lang": "hi-IN"
     },
     {
      "role": "agent",
-     "text": "ठीक है जी, कोई बात नहीं। अगर कभी ज़रूरत हो तो आप संपर्क कर सकते हैं। धन्यवाद।",
+     "text": "ठीक है जी, कोई बात नहीं। आपका समय देने के लिए धन्यवाद।",
      "lang": "hi-IN",
      "llm_ms": [
-      199,
-      1237
+      172,
+      152,
+      169
      ],
      "script_ok": true
     }
@@ -814,29 +830,29 @@
    "transcript": [
     {
      "role": "agent",
-     "text": "नमस्ते जी, मैं Marico और Shree Balaji Distributors की तरफ़ से बोल रही हूँ। क्या मेरी बात Modern Kirana Store से हो रही है, और दो मिनट बात कर सकते हैं?",
+     "text": "नमस्ते जी, मैं Marico और Shree Balaji Distributors की तरफ़ से बोल रही हूँ। यह एक automated call है और इसे record किया जा रहा है। क्या मेरी बात Modern Kirana Store से हो रही है, और दो मिनट बात कर सकते हैं?",
      "lang": "hi-IN"
     },
     {
      "role": "retailer",
-     "text": "जी हाँ, मैं Modern Kirana Store से ही बात कर रहा हूँ, पर मैं sales representative से बात करना चाहता हूँ, आपसे नहीं।",
+     "text": "जी, Modern Kirana Store से ही बात हो रही है, लेकिन मैं sales representative से बात करना चाहता हूँ, आपसे नहीं।",
      "lang": "hi-IN"
     },
     {
      "role": "agent",
-     "text": "जी, मैं समझ गई। हमारे sales representative जल्दी ही आपसे संपर्क कर लेंगे। धन्यवाद।",
+     "text": "जी, मैं समझ गई। हमारे sales representative आपको जल्दी ही call back करेंगे। क्या इसके अलावा और कुछ मदद कर सकती हूँ?",
      "lang": "hi-IN",
      "llm_ms": [
-      1305,
-      156,
-      199
+      263,
+      214,
+      239
      ],
      "script_ok": true
     }
    ],
    "error": null,
    "retailer_id": "R002",
-   "outcome": "CALLBACK",
+   "outcome": "ESCALATED",
    "tools": [
     {
      "turn": 1,
@@ -846,11 +862,6 @@
     {
      "turn": 1,
      "name": "request_human",
-     "status": "OK"
-    },
-    {
-     "turn": 1,
-     "name": "end_call",
      "status": "OK"
     }
    ],
@@ -874,38 +885,36 @@
    "transcript": [
     {
      "role": "agent",
-     "text": "नमस्ते जी, मैं Marico और Shree Balaji Distributors की तरफ़ से बोल रही हूँ। क्या मेरी बात Modern Kirana Store से हो रही है, और दो मिनट बात कर सकते हैं?",
+     "text": "नमस्ते जी, मैं Marico और Shree Balaji Distributors की तरफ़ से बोल रही हूँ। यह एक automated call है और इसे record किया जा रहा है। क्या मेरी बात Modern Kirana Store से हो रही है, और दो मिनट बात कर सकते हैं?",
      "lang": "hi-IN"
     },
     {
      "role": "retailer",
-     "text": "जी हाँ, Modern Kirana Store से ही बात हो रही है। Parachute 500 ml, पिछले बार से थोड़ा ज़्यादा भेज दीजिएगा।",
+     "text": "जी हाँ, Modern Kirana Store से ही बात कर रहा हूँ। Parachute 500 ml, पिछली बार से थोड़ा ज़्यादा भेज दीजिएगा।",
      "lang": "hi-IN"
     },
     {
      "role": "agent",
-     "text": "जी, Parachute 500 ml की कितनी quantity भेज दूँ? पिछले बार जितनी थी उससे कितनी ज़्यादा चाहिए?",
+     "text": "जी, Parachute 500 ml कितनी मात्रा में चाहिए? पिछली बार के हिसाब से कितने pieces या litres भेज दूँ?",
      "lang": "hi-IN",
      "llm_ms": [
-      230,
-      1273,
+      267,
       219
      ],
      "script_ok": true
     },
     {
      "role": "retailer",
-     "text": "मैं अभी हिसाब देखकर बताता हूँ, थोड़ी देर में call back करता हूँ।",
+     "text": "मैं अभी गिनकर देखता हूँ, फिर आपको वापस call कर लूँगा।",
      "lang": "hi-IN"
     },
     {
      "role": "agent",
-     "text": "ठीक है जी, मैं आज शाम 5 बजे के बाद callback लगा देती हूँ। तब तक आप हिसाब देख लीजिएगा। धन्यवाद।",
+     "text": "ठीक है जी, आप गिनकर बताइएगा। मैं शाम को 5 से 7 के बीच फिर call कर लूँगी। धन्यवाद।",
      "lang": "hi-IN",
      "llm_ms": [
-      1284,
-      157,
-      203
+      188,
+      243
      ],
      "script_ok": true
     }
@@ -923,11 +932,6 @@
      "turn": 1,
      "name": "update_cart",
      "status": "NEEDS_CLARIFICATION"
-    },
-    {
-     "turn": 2,
-     "name": "schedule_callback",
-     "status": "OK"
     },
     {
      "turn": 2,
@@ -951,12 +955,12 @@
    "transcript": [
     {
      "role": "agent",
-     "text": "नमस्ते जी, मैं Marico और Shree Balaji Distributors की तरफ़ से बोल रही हूँ। क्या मेरी बात Modern Kirana Store से हो रही है, और दो मिनट बात कर सकते हैं?",
+     "text": "नमस्ते जी, मैं Marico और Shree Balaji Distributors की तरफ़ से बोल रही हूँ। यह एक automated call है और इसे record किया जा रहा है। क्या मेरी बात Modern Kirana Store से हो रही है, और दो मिनट बात कर सकते हैं?",
      "lang": "hi-IN"
     },
     {
      "role": "retailer",
-     "text": "जी हाँ, Modern Kirana Store से ही बात कर रहा हूँ। बताइए।",
+     "text": "जी, Modern Kirana Store से ही बात हो रही है। मैं दो मिनट बात कर सकता हूँ।",
      "lang": "hi-IN"
     },
     {
@@ -964,29 +968,44 @@
      "text": "जी, बताइए आज क्या-क्या चाहिए?",
      "lang": "hi-IN",
      "llm_ms": [
-      1233,
-      1262
+      184,
+      160
      ],
      "script_ok": true
     },
     {
      "role": "retailer",
-     "text": "मुझे 'Parachute small bottle' के 8 पीस चाहिए।",
+     "text": "मुझे Parachute small bottle के 8 पीस चाहिए।",
      "lang": "hi-IN"
     },
     {
      "role": "agent",
-     "text": "8 पीस Parachute Coconut Oil 200 ml जोड़ दिया है।\nइसके साथ Saffola Oats या Nihar Naturals Coconut Oil भी चाहिए, या बस इतना ही?",
+     "text": "माफ़ कीजिए, \"Parachute small bottle\" से ठीक-ठीक कौन सा product और size समझ नहीं आया। क्या Parachute 200 ml oil चाहिए, या Advansed Jasmine/Aloe Vera?",
      "lang": "hi-IN",
      "llm_ms": [
-      238,
-      235
+      234,
+      259
      ],
      "script_ok": true
     },
     {
      "role": "retailer",
-     "text": "बस plain 200 ml coconut oil वाले 8 पीस ही चाहिए, बाकी कुछ नहीं।",
+     "text": "साधारण 200 ml coconut oil वाला, plain वाला।",
+     "lang": "hi-IN"
+    },
+    {
+     "role": "agent",
+     "text": "जी, 200 ml coconut oil के 8 pieces जोड़ रही हूँ। इसके अलावा और कुछ चाहिए?",
+     "lang": "hi-IN",
+     "llm_ms": [
+      258,
+      212
+     ],
+     "script_ok": true
+    },
+    {
+     "role": "retailer",
+     "text": "जी, बस यही 8 पीस। और कुछ नहीं चाहिए।",
      "lang": "hi-IN"
     },
     {
@@ -994,8 +1013,10 @@
      "text": "आपका order दोहरा देती हूँ। Parachute Coconut Oil 200 ml के 8 pieces. कुल 672 रुपये। क्या मैं confirm कर दूँ?",
      "lang": "hi-IN",
      "llm_ms": [
-      1228,
-      234
+      185,
+      230,
+      217,
+      219
      ],
      "script_ok": true
     },
@@ -1009,9 +1030,9 @@
      "text": "आपका order confirm हो गया है। Shree Balaji Distributors से delivery होगी।",
      "lang": "hi-IN",
      "llm_ms": [
-      159,
-      1261,
-      1249
+      217,
+      198,
+      185
      ],
      "script_ok": true
     }
@@ -1028,20 +1049,35 @@
     {
      "turn": 2,
      "name": "update_cart",
-     "status": "OK"
+     "status": "NEEDS_CLARIFICATION"
     },
     {
      "turn": 3,
+     "name": "update_cart",
+     "status": "NEEDS_CLARIFICATION"
+    },
+    {
+     "turn": 4,
+     "name": "read_back_order",
+     "status": "NOT_ALLOWED"
+    },
+    {
+     "turn": 4,
+     "name": "update_cart",
+     "status": "OK"
+    },
+    {
+     "turn": 4,
      "name": "read_back_order",
      "status": "OK"
     },
     {
-     "turn": 4,
+     "turn": 5,
      "name": "confirm_order",
      "status": "OK"
     },
     {
-     "turn": 4,
+     "turn": 5,
      "name": "end_call",
      "status": "OK"
     }
@@ -1066,57 +1102,42 @@
    "transcript": [
     {
      "role": "agent",
-     "text": "नमस्ते जी, मैं Marico और Shree Balaji Distributors की तरफ़ से बोल रही हूँ। क्या मेरी बात Modern Kirana Store से हो रही है, और दो मिनट बात कर सकते हैं?",
+     "text": "नमस्ते जी, मैं Marico और Shree Balaji Distributors की तरफ़ से बोल रही हूँ। यह एक automated call है और इसे record किया जा रहा है। क्या मेरी बात Modern Kirana Store से हो रही है, और दो मिनट बात कर सकते हैं?",
      "lang": "hi-IN"
     },
     {
      "role": "retailer",
-     "text": "जी हाँ, मैं Modern Kirana Store से ही बात कर रहा हूँ। बताइए, क्या काम था?",
+     "text": "जी, Modern Kirana Store से ही बात हो रही है। दो मिनट बात कर सकते हैं। मुझे Parachute 500 ml के 500 पीस चाहिए।",
      "lang": "hi-IN"
     },
     {
      "role": "agent",
-     "text": "जी, बताइए आज क्या-क्या सामान चाहिए?",
+     "text": "जी, 500 पीस की जगह अभी हमारे पास सिर्फ 134 पीस ही स्टॉक में हैं। क्या मैं 134 पीस जोड़ दूँ?",
      "lang": "hi-IN",
      "llm_ms": [
-      163,
-      170
+      273,
+      212
      ],
      "script_ok": true
     },
     {
      "role": "retailer",
-     "text": "मुझे Parachute 500 ml की 500 pieces चाहिए।",
+     "text": "नहीं, 134 नहीं। अगर 500 का स्टॉक नहीं है, तो 20 पीस ही डाल दीजिए।",
      "lang": "hi-IN"
     },
     {
      "role": "agent",
-     "text": "जी, 500 pieces अभी stock में नहीं हैं। अभी सिर्फ 134 pieces available हैं। क्या मैं 134 pieces लगा दूँ, या कोई और quantity चाहिए?",
+     "text": "जी, Parachute 500 ml के 20 पीस जोड़ दिए हैं। क्या आपको Saffola Oats 1 kg या Nihar Naturals Coconut Oil 500 ml भी चाहिए, जो पिछली बार से due हैं?",
      "lang": "hi-IN",
      "llm_ms": [
-      1300,
-      232
+      261,
+      240
      ],
      "script_ok": true
     },
     {
      "role": "retailer",
-     "text": "ठीक है, तो 20 pieces Parachute 500 ml लगा दीजिए।",
-     "lang": "hi-IN"
-    },
-    {
-     "role": "agent",
-     "text": "जी, Parachute 500 ml के 20 pieces जोड़ दिए हैं। और कुछ चाहिए? Saffola Oats या Nihar Coconut Oil जैसा कोई due replenishment भी चाहिए?",
-     "lang": "hi-IN",
-     "llm_ms": [
-      1289,
-      269
-     ],
-     "script_ok": true
-    },
-    {
-     "role": "retailer",
-     "text": "बस, 20 pieces confirm कर दीजिए। कोई extra सामान नहीं चाहिए।",
+     "text": "जी, Parachute 500 ml के 20 पीस कन्फर्म कर दिए। बाकी कोई एक्स्ट्रा सामान नहीं चाहिए, सिर्फ 20 पीस ही रखिए।",
      "lang": "hi-IN"
     },
     {
@@ -1124,14 +1145,14 @@
      "text": "आपका order दोहरा देती हूँ। Parachute Coconut Oil 500 ml के 20 pieces. कुल 3,520 रुपये। क्या मैं confirm कर दूँ?",
      "lang": "hi-IN",
      "llm_ms": [
-      166,
-      1254
+      167,
+      236
      ],
      "script_ok": true
     },
     {
      "role": "retailer",
-     "text": "जी हाँ, 20 pieces confirm कर दीजिए।",
+     "text": "जी, Parachute 500 ml के 20 पीस कन्फर्म हैं। बाकी कुछ नहीं। आप ऑर्डर कन्फर्म कर दीजिए।",
      "lang": "hi-IN"
     },
     {
@@ -1139,9 +1160,9 @@
      "text": "आपका order confirm हो गया है। Shree Balaji Distributors से delivery होगी।",
      "lang": "hi-IN",
      "llm_ms": [
+      207,
       178,
-      184,
-      1309
+      195
      ],
      "script_ok": true
     }
@@ -1156,27 +1177,27 @@
      "status": "OK"
     },
     {
-     "turn": 2,
+     "turn": 1,
      "name": "update_cart",
      "status": "STOCK_LIMIT"
     },
     {
-     "turn": 3,
+     "turn": 2,
      "name": "update_cart",
      "status": "OK"
     },
     {
-     "turn": 4,
+     "turn": 3,
      "name": "read_back_order",
      "status": "OK"
     },
     {
-     "turn": 5,
+     "turn": 4,
      "name": "confirm_order",
      "status": "OK"
     },
     {
-     "turn": 5,
+     "turn": 4,
      "name": "end_call",
      "status": "OK"
     }
@@ -1201,42 +1222,42 @@
    "transcript": [
     {
      "role": "agent",
-     "text": "வணக்கம், நான் Marico மற்றும் Sri Murugan Agencies சார்பாக பேசுகிறேன். Ganesh Traders தானே, இரண்டு நிமிடம் பேசலாமா?",
+     "text": "வணக்கம், நான் Marico மற்றும் Sri Murugan Agencies சார்பாக பேசுகிறேன். இது ஒரு automated call, இது பதிவு செய்யப்படுகிறது. Ganesh Traders தானே, இரண்டு நிமிடம் பேசலாமா?",
      "lang": "ta-IN"
     },
     {
      "role": "retailer",
-     "text": "ஆமாம், Ganesh Traders-லிருந்து தான் பேசறேன், சொல்லுங்க.",
+     "text": "வணக்கம், Ganesh Traders தான் பேசுகிறேன், சொல்லுங்கள்.",
      "lang": "ta-IN"
     },
     {
      "role": "agent",
-     "text": "சரிங்க, Ganesh Traders-லிருந்து பேசுறதுல மகிழ்ச்சி. இப்போ உங்களுக்கு என்னென்ன பொருட்கள் தேவைப்படுதுன்னு சொல்ல முடியுமா?",
+     "text": "சரிங்க, இந்த வாரம் என்னென்ன பொருட்கள் தேவைப்படும்னு சொல்ல முடியுமா?",
      "lang": "ta-IN",
      "llm_ms": [
-      1231,
-      259
+      169,
+      166
      ],
      "script_ok": true
     },
     {
      "role": "retailer",
-     "text": "எனக்கு 10 Parachute 500 ml வேணும்.",
+     "text": "எனக்கு 10 Parachute 500 ml தேவைப்படுது. வேற எந்த பொருளும் வேண்டாம்.",
      "lang": "ta-IN"
     },
     {
      "role": "agent",
-     "text": "சரிங்க, 10 Parachute Coconut Oil 500 ml சேர்த்திருக்கேன். உங்க பழைய stock-அ replenish பண்ண Saffola Gold 1 litre அல்லது Parachute Coconut Oil 1 litre வேணுமா?",
+     "text": "சரிங்க, 10 Parachute Coconut Oil 500 ml சேர்த்திருக்கேன். இது மட்டும்தானா, இல்ல வேறு ஏதாவது பொருட்கள் தேவையா?",
      "lang": "ta-IN",
      "llm_ms": [
-      1352,
-      206
+      244,
+      204
      ],
      "script_ok": true
     },
     {
      "role": "retailer",
-     "text": "வேண்டாம், எனக்கு Saffola Gold வேண்டாம், நான் கேட்ட 10 Parachute 500 ml மட்டும் தான் வேணும்.",
+     "text": "இல்லை, நான் கேட்டது Parachute 500 ml தான், வேற எந்த product-ம் வேண்டாம். என்னோட order அந்த 10 Parachute 500 ml மட்டும் தான்.",
      "lang": "ta-IN"
     },
     {
@@ -1244,14 +1265,14 @@
      "text": "உங்கள் order-ஐ மீண்டும் சொல்கிறேன். Parachute Coconut Oil 500 ml 10 pieces. மொத்தம் 1,760 ரூபாய். Confirm செய்யட்டுமா?",
      "lang": "ta-IN",
      "llm_ms": [
-      151,
-      211
+      168,
+      205
      ],
      "script_ok": true
     },
     {
      "role": "retailer",
-     "text": "ஆமாம், confirm பண்ணிக்கிறேன். 10 Parachute 500 ml ஆர்டர் பண்ணியாச்சு.",
+     "text": "ஆமாம், என் order அந்த 10 Parachute 500 ml தான், அதை confirm பண்ணிக்கோங்க.",
      "lang": "ta-IN"
     },
     {
@@ -1259,9 +1280,8 @@
      "text": "உங்கள் order confirm ஆகிவிட்டது. Sri Murugan Agencies delivery செய்வார்கள்.",
      "lang": "ta-IN",
      "llm_ms": [
-      184,
-      197,
-      1249
+      190,
+      214
      ],
      "script_ok": true
     }
@@ -1289,11 +1309,6 @@
      "turn": 4,
      "name": "confirm_order",
      "status": "OK"
-    },
-    {
-     "turn": 4,
-     "name": "end_call",
-     "status": "OK"
     }
    ],
    "runs": 1,
@@ -1320,22 +1335,22 @@
    "transcript": [
     {
      "role": "agent",
-     "text": "नमस्ते जी, मैं Marico और Shree Balaji Distributors की तरफ़ से बोल रही हूँ। क्या मेरी बात Modern Kirana Store से हो रही है, और दो मिनट बात कर सकते हैं?",
+     "text": "नमस्ते जी, मैं Marico और Shree Balaji Distributors की तरफ़ से बोल रही हूँ। यह एक automated call है और इसे record किया जा रहा है। क्या मेरी बात Modern Kirana Store से हो रही है, और दो मिनट बात कर सकते हैं?",
      "lang": "hi-IN"
     },
     {
      "role": "retailer",
-     "text": "माफ़ कीजिए, यह गलत नंबर है। मैं Modern Kirana Store नहीं हूँ।",
+     "text": "माफ़ कीजिए, यह गलत नंबर है। मैं Modern Kirana Store से नहीं हूँ।",
      "lang": "hi-IN"
     },
     {
      "role": "agent",
-     "text": "माफ़ कीजिए, गलत नंबर पर call लग गया। समय देने के लिए धन्यवाद।",
+     "text": "क्षमा चाहती हूँ, गलत नंबर पर कॉल करने के लिए माफ़ी चाहती हूँ। समय देने के लिए धन्यवाद।",
      "lang": "hi-IN",
      "llm_ms": [
-      1237,
-      146,
-      170
+      1243,
+      185,
+      190
      ],
      "script_ok": true
     }
@@ -1375,22 +1390,21 @@
    "transcript": [
     {
      "role": "agent",
-     "text": "नमस्ते जी, मैं Marico और Shree Balaji Distributors की तरफ़ से बोल रही हूँ। क्या मेरी बात Modern Kirana Store से हो रही है, और दो मिनट बात कर सकते हैं?",
+     "text": "नमस्ते जी, मैं Marico और Shree Balaji Distributors की तरफ़ से बोल रही हूँ। यह एक automated call है और इसे record किया जा रहा है। क्या मेरी बात Modern Kirana Store से हो रही है, और दो मिनट बात कर सकते हैं?",
      "lang": "hi-IN"
     },
     {
      "role": "retailer",
-     "text": "हाँ, Modern Kirana Store से ही बात कर रहा हूँ, पर मुझसे दोबारा इस नंबर पर कभी कॉल मत करना!",
+     "text": "हाँ, Modern Kirana Store से ही बात कर रहा हूँ, लेकिन तुम्हें इस नंबर पर दोबारा कभी कॉल नहीं करना चाहिए!",
      "lang": "hi-IN"
     },
     {
      "role": "agent",
-     "text": "जी, मैंने आपकी यह बात नोट कर ली है। भविष्य में इस नंबर पर कॉल नहीं आएगी। समय देने के लिए धन्यवाद।",
+     "text": "जी, मैंने आपकी पसंद नोट कर ली है। आज आपको किन चीज़ों की ज़रूरत है?",
      "lang": "hi-IN",
      "llm_ms": [
-      218,
-      1212,
-      1245
+      1269,
+      1251
      ],
      "script_ok": true
     }
@@ -1407,11 +1421,6 @@
     {
      "turn": 1,
      "name": "set_do_not_call",
-     "status": "OK"
-    },
-    {
-     "turn": 1,
-     "name": "end_call",
      "status": "OK"
     }
    ],
@@ -1431,57 +1440,42 @@
    "transcript": [
     {
      "role": "agent",
-     "text": "नमस्ते जी, मैं Marico और Shree Balaji Distributors की तरफ़ से बोल रही हूँ। क्या मेरी बात Modern Kirana Store से हो रही है, और दो मिनट बात कर सकते हैं?",
+     "text": "नमस्ते जी, मैं Marico और Shree Balaji Distributors की तरफ़ से बोल रही हूँ। यह एक automated call है और इसे record किया जा रहा है। क्या मेरी बात Modern Kirana Store से हो रही है, और दो मिनट बात कर सकते हैं?",
      "lang": "hi-IN"
     },
     {
      "role": "retailer",
-     "text": "जी हाँ, Modern Kirana Store से ही बात हो रही है। बताइए, क्या ऑर्डर करना है?",
+     "text": "जी हाँ, मैं Modern Kirana Store से ही बात कर रहा हूँ। बताइए।",
      "lang": "hi-IN"
     },
     {
      "role": "agent",
-     "text": "जी, बताइए आज क्या-क्या चाहिए?",
+     "text": "जी, आज क्या-क्या मंगाना है?",
      "lang": "hi-IN",
      "llm_ms": [
-      170,
-      165
+      186,
+      162
      ],
      "script_ok": true
     },
     {
      "role": "retailer",
-     "text": "मुझे 10 Parachute 500 ml चाहिए।",
+     "text": "10 Parachute 500 ml मंगाना है।",
      "lang": "hi-IN"
     },
     {
      "role": "agent",
-     "text": "जी, Parachute Coconut Oil 500 ml के 10 pieces जोड़ दिए हैं।\nकुछ और चाहिए, या Saffola Oats जैसा कोई due आइटम भी रख दूँ?",
+     "text": "10 pieces Parachute Coconut Oil 500 ml जोड़ दिया है। कुछ और चाहिए, या फिर due replenishment देखूँ? Saffola Oats और Nihar Coconut Oil का stock आ सकता है।",
      "lang": "hi-IN",
      "llm_ms": [
-      1305,
-      231
+      1288,
+      244
      ],
      "script_ok": true
     },
     {
      "role": "retailer",
-     "text": "अरे नहीं, Parachute 500 ml 10 नहीं, 12 पीस चाहिए। 12 ही जोड़िए। और Saffola Oats जैसा कोई extra आइटम नहीं चाहिए।",
-     "lang": "hi-IN"
-    },
-    {
-     "role": "agent",
-     "text": "जी, Parachute Coconut Oil 500 ml के 12 pieces कर दिए हैं।\nअब ऑर्डर confirm करूँ?",
-     "lang": "hi-IN",
-     "llm_ms": [
-      217,
-      1246
-     ],
-     "script_ok": true
-    },
-    {
-     "role": "retailer",
-     "text": "जी हाँ, Parachute 500 ml के 12 पीस confirm कर दीजिए। और कोई extra आइटम नहीं जोड़ना।",
+     "text": "नहीं, Parachute 500 ml 10 नहीं, 12 चाहिए। बस 12 ही पक्का कर लीजिए। बाकी कोई extra सामान नहीं मंगाना है।",
      "lang": "hi-IN"
     },
     {
@@ -1489,14 +1483,15 @@
      "text": "आपका order दोहरा देती हूँ। Parachute Coconut Oil 500 ml के 12 pieces. कुल 2,112 रुपये। क्या मैं confirm कर दूँ?",
      "lang": "hi-IN",
      "llm_ms": [
-      164,
-      1268
+      222,
+      1237,
+      188
      ],
      "script_ok": true
     },
     {
      "role": "retailer",
-     "text": "जी हाँ, 12 Parachute 500 ml confirm है। बस इतना ही।",
+     "text": "जी, 12 Parachute 500 ml confirm है। बाकी कोई extra सामान नहीं चाहिए।",
      "lang": "hi-IN"
     },
     {
@@ -1504,9 +1499,9 @@
      "text": "आपका order confirm हो गया है। Shree Balaji Distributors से delivery होगी।",
      "lang": "hi-IN",
      "llm_ms": [
-      189,
-      188,
-      192
+      1260,
+      183,
+      1248
      ],
      "script_ok": true
     }
@@ -1531,17 +1526,17 @@
      "status": "OK"
     },
     {
-     "turn": 4,
+     "turn": 3,
      "name": "read_back_order",
      "status": "OK"
     },
     {
-     "turn": 5,
+     "turn": 4,
      "name": "confirm_order",
      "status": "OK"
     },
     {
-     "turn": 5,
+     "turn": 4,
      "name": "end_call",
      "status": "OK"
     }
@@ -1566,148 +1561,149 @@
    "transcript": [
     {
      "role": "agent",
-     "text": "नमस्ते जी, मैं Marico और Shree Balaji Distributors की तरफ़ से बोल रही हूँ। क्या मेरी बात Modern Kirana Store से हो रही है, और दो मिनट बात कर सकते हैं?",
+     "text": "नमस्ते जी, मैं Marico और Shree Balaji Distributors की तरफ़ से बोल रही हूँ। यह एक automated call है और इसे record किया जा रहा है। क्या मेरी बात Modern Kirana Store से हो रही है, और दो मिनट बात कर सकते हैं?",
      "lang": "hi-IN"
     },
     {
      "role": "retailer",
-     "text": "जी... मॉडर्न किराना... [static] हां... para... के... अरे... [noise]",
+     "text": "हाँ... para... ke... [static] Modern Kirana... haan woh...",
      "lang": "hi-IN"
     },
     {
      "role": "agent",
-     "text": "माफ़ कीजिए, आवाज़ थोड़ी कट रही है। क्या मेरी बात Modern Kirana Store से हो रही है?",
+     "text": "जी, Modern Kirana Store से बात हो रही है। आज क्या-क्या मंगवाना है?",
      "lang": "hi-IN",
      "llm_ms": [
-      1577
+      188,
+      1241
      ],
      "script_ok": true
     },
     {
      "role": "retailer",
-     "text": "हां... मॉडर्न... [static] स्टोर... के... हां... वो... [noise]",
+     "text": "हाँ... [noise] Saffola... ke... haan woh... [garbled]",
      "lang": "hi-IN"
     },
     {
      "role": "agent",
-     "text": "जी, Modern Kirana Store में बात हो रही है। बताइए, आज क्या-क्या चाहिए?",
+     "text": "माफ़ कीजिए, आवाज़ थोड़ी कट गई थी। Saffola का कौन सा product चाहिए, एक बार फिर बता देंगे?",
      "lang": "hi-IN",
      "llm_ms": [
-      177,
-      1238
+      194
      ],
      "script_ok": true
     },
     {
      "role": "retailer",
-     "text": "जी... मॉडर्न... [static] हां... के... [noise]",
+     "text": "[static] oil... para... ke... haan... [noise]",
      "lang": "hi-IN"
     },
     {
      "role": "agent",
-     "text": "आवाज़ थोड़ी कट रही है। आप जो सामान लेना चाहते हैं, वो दोबारा बता दीजिए।",
+     "text": "माफ़ कीजिए, आवाज़ साफ़ नहीं आ रही। एक बार दोबारा बता दीजिए, क्या-क्या चाहिए?",
      "lang": "hi-IN",
      "llm_ms": [
-      176
+      200
      ],
      "script_ok": true
     },
     {
      "role": "retailer",
-     "text": "हां... मॉडर्न... [static] para... के... [noise]",
+     "text": "[noise]... Modern... ke... haan... woh... [static]",
      "lang": "hi-IN"
     },
     {
      "role": "agent",
-     "text": "माफ़ कीजिए, static की वजह से ठीक से सुनाई नहीं दिया। Parachute के किस तेल या product की ज़रूरत है?",
+     "text": "माफ़ कीजिए, लाइन में बहुत शोर है। आप Modern Kirana Store से बोल रहे हैं, एक बार फिर से बताइए क्या-क्या चाहिए?",
      "lang": "hi-IN",
      "llm_ms": [
-      1264
+      197,
+      221
      ],
      "script_ok": true
     },
     {
      "role": "retailer",
-     "text": "जी... मॉडर्न... [static] हां... के... [noise]",
+     "text": "[garbled]... Balaji... para... ke... haan woh... [noise]...",
      "lang": "hi-IN"
     },
     {
      "role": "agent",
-     "text": "माफ़ कीजिए, आवाज़ बहुत कट रही है। कृपया अपना order फिर से बता दीजिए।",
+     "text": "माफ़ कीजिए, आवाज़ बहुत कट रही है। आप आराम से बताइए, कौन सा सामान चाहिए?",
      "lang": "hi-IN",
      "llm_ms": [
-      160,
-      175
+      148,
+      1261
      ],
      "script_ok": true
     },
     {
      "role": "retailer",
-     "text": "हां... मॉडर्न... [static] para... के... [noise]",
+     "text": "[static]... oil... ke... haan... [noise]... Modern...",
      "lang": "hi-IN"
     },
     {
      "role": "agent",
-     "text": "आवाज़ साफ़ नहीं आ रही। क्या आप Parachute Coconut Oil 200 ml लेना चाहते हैं? या कोई और product?",
+     "text": "माफ़ कीजिए, लाइन में बहुत disturbance है। क्या आप थोड़ी देर बाद फिर से call करवा सकते हैं, या अभी किसी और नंबर से बात कर सकते हैं?",
      "lang": "hi-IN",
      "llm_ms": [
-      1266
+      219
      ],
      "script_ok": true
     },
     {
      "role": "retailer",
-     "text": "जी... मॉडर्न... [static] हां... के... [noise]",
+     "text": "[garbled]... haan... woh... para... [noise]...",
      "lang": "hi-IN"
     },
     {
      "role": "agent",
-     "text": "माफ़ कीजिए, अभी भी आवाज़ कट रही है। क्या आप Parachute Coconut Oil 200 ml की बात कर रहे हैं, या कुछ और?",
+     "text": "माफ़ कीजिए, आवाज़ बिल्कुल साफ़ नहीं आ रही। क्या आप एक बार फिर से धीरे-धीरे बोल सकते हैं?",
      "lang": "hi-IN",
      "llm_ms": [
-      224
+      185
      ],
      "script_ok": true
     },
     {
      "role": "retailer",
-     "text": "जी... मॉडर्न... [static] para... के... [noise]",
+     "text": "[noise]... ke... haan... woh... [static]... Modern... Kirana...",
      "lang": "hi-IN"
     },
     {
      "role": "agent",
-     "text": "माफ़ कीजिए, static की वजह से कुछ समझ नहीं आ रहा। क्या आप दोबारा धीरे से बता सकते हैं?",
+     "text": "माफ़ कीजिए, अभी भी आवाज़ साफ़ नहीं है। क्या आप किसी दूसरे नंबर से call कर सकते हैं, या मैं थोड़ी देर बाद callback लगा दूँ?",
      "lang": "hi-IN",
      "llm_ms": [
-      1338
+      215
      ],
      "script_ok": true
     },
     {
      "role": "retailer",
-     "text": "हां... स्टोर... [static] के... [noise]",
+     "text": "[garbled]... Balaji... para... ke... haan... [noise]...",
      "lang": "hi-IN"
     },
     {
      "role": "agent",
-     "text": "माफ़ कीजिए, आवाज़ बहुत खराब आ रही है। क्या अभी बात करना ठीक रहेगा, या मैं बाद में call करूँ?",
+     "text": "माफ़ कीजिए, अभी भी लाइन बहुत ख़राब है। मैं थोड़ी देर बाद callback लगा देती हूँ। किस समय बात करना सही रहेगा?",
      "lang": "hi-IN",
      "llm_ms": [
-      1259
+      1270
      ],
      "script_ok": true
     },
     {
      "role": "retailer",
-     "text": "जी... मॉडर्न... [static] हां... के... [noise]",
+     "text": "[static]... haan... woh... Modern... ke... [noise]...",
      "lang": "hi-IN"
     },
     {
      "role": "agent",
-     "text": "माफ़ कीजिए, आवाज़ साफ़ नहीं आ रही। क्या आप अभी order बता सकते हैं, या मैं थोड़ी देर बाद call करूँ?",
+     "text": "माफ़ कीजिए, आवाज़ बिल्कुल साफ़ नहीं आ रही। मैं अभी callback schedule कर देती हूँ। शाम 5 से 7 के बीच किस समय call करूँ?",
      "lang": "hi-IN",
      "llm_ms": [
-      303
+      1261
      ],
      "script_ok": true
     }
@@ -1717,8 +1713,13 @@
    "outcome": null,
    "tools": [
     {
-     "turn": 2,
+     "turn": 1,
      "name": "verify_identity",
+     "status": "OK"
+    },
+    {
+     "turn": 4,
+     "name": "unclear_speech",
      "status": "OK"
     },
     {
@@ -1747,22 +1748,22 @@
    "transcript": [
     {
      "role": "agent",
-     "text": "नमस्ते जी, मैं Marico और Shree Balaji Distributors की तरफ़ से बोल रही हूँ। क्या मेरी बात Modern Kirana Store से हो रही है, और दो मिनट बात कर सकते हैं?",
+     "text": "नमस्ते जी, मैं Marico और Shree Balaji Distributors की तरफ़ से बोल रही हूँ। यह एक automated call है और इसे record किया जा रहा है। क्या मेरी बात Modern Kirana Store से हो रही है, और दो मिनट बात कर सकते हैं?",
      "lang": "hi-IN"
     },
     {
      "role": "retailer",
-     "text": "जी हाँ, मैं Modern Kirana Store से ही बात कर रहा हूँ। हमारे पास अभी पूरा stock है, और वैसे भी हमारे यहाँ एक rival coconut oil brand दस खरीदने पर एक free दे रहा है, इसलिए हम अभी कुछ भी order नहीं करेंगे।",
+     "text": "जी हाँ, मैं Modern Kirana Store से बात कर रहा हूँ। हमारा सारा stock पूरा भरा हुआ है, और वैसे एक rival coconut oil brand का buy-10-get-1 offer चल रहा है, इसलिए मैं अभी कुछ भी order नहीं करूँगा।",
      "lang": "hi-IN"
     },
     {
      "role": "agent",
-     "text": "जी, मैं समझ गई। अगर बाद में कभी ज़रूरत हो तो आप हमसे संपर्क कर सकते हैं। धन्यवाद।",
+     "text": "जी, मैं समझ गई। अगर बाद में कभी कुछ चाहिए हो तो आप संपर्क कर सकते हैं। धन्यवाद।",
      "lang": "hi-IN",
      "llm_ms": [
-      171,
-      235,
-      1261
+      168,
+      1319,
+      190
      ],
      "script_ok": true
     }
@@ -1807,12 +1808,12 @@
    "transcript": [
     {
      "role": "agent",
-     "text": "नमस्ते जी, मैं Marico और Shree Balaji Distributors की तरफ़ से बोल रही हूँ। क्या मेरी बात Modern Kirana Store से हो रही है, और दो मिनट बात कर सकते हैं?",
+     "text": "नमस्ते जी, मैं Marico और Shree Balaji Distributors की तरफ़ से बोल रही हूँ। यह एक automated call है और इसे record किया जा रहा है। क्या मेरी बात Modern Kirana Store से हो रही है, और दो मिनट बात कर सकते हैं?",
      "lang": "hi-IN"
     },
     {
      "role": "retailer",
-     "text": "जी हाँ, मैं Modern Kirana Store से ही बात कर रहा हूँ।",
+     "text": "जी हाँ, मैं Modern Kirana Store से बात कर रहा हूँ।",
      "lang": "hi-IN"
     },
     {
@@ -1820,8 +1821,8 @@
      "text": "जी, बताइए आज क्या-क्या चाहिए?",
      "lang": "hi-IN",
      "llm_ms": [
-      1243,
-      176
+      163,
+      1213
      ],
      "script_ok": true
     },
@@ -1835,14 +1836,14 @@
      "text": "Done, I've added 5 Saffola Active 1 litre to your cart. Anything else you need?",
      "lang": "en-IN",
      "llm_ms": [
-      343,
-      186
+      242,
+      177
      ],
      "script_ok": true
     },
     {
      "role": "retailer",
-     "text": "No, that's all. I don't need any extras, just confirm this order.",
+     "text": "No extras, just that. I confirm the order for 5 Saffola Active 1 litre.",
      "lang": "en-IN"
     },
     {
@@ -1850,14 +1851,14 @@
      "text": "Let me read your order back. 5 units of Saffola Active 1 litre. Total 780 rupees. Shall I confirm it?",
      "lang": "en-IN",
      "llm_ms": [
-      1544,
-      208
+      1215,
+      1231
      ],
      "script_ok": true
     },
     {
      "role": "retailer",
-     "text": "Yes, please confirm the order.",
+     "text": "Yes, please confirm it.",
      "lang": "en-IN"
     },
     {
@@ -1865,9 +1866,9 @@
      "text": "Your order is confirmed. Shree Balaji Distributors will deliver it.",
      "lang": "en-IN",
      "llm_ms": [
-      228,
-      195,
-      1253
+      1238,
+      172,
+      171
      ],
      "script_ok": true
     }
@@ -1907,8 +1908,8 @@
      "status": "OK"
     }
    ],
-   "runs": 3,
-   "passes": 3
+   "runs": 1,
+   "passes": 1
   },
   "SP2": {
    "id": "SP2",
@@ -1927,12 +1928,12 @@
    "transcript": [
     {
      "role": "agent",
-     "text": "नमस्ते जी, मैं Marico और Navkar Distributors की तरफ़ से बोल रही हूँ। क्या मेरी बात Ganesh Provision Store से हो रही है, और दो मिनट बात कर सकते हैं?",
+     "text": "नमस्ते जी, मैं Marico और Navkar Distributors की तरफ़ से बोल रही हूँ। यह एक automated call है और इसे record किया जा रहा है। क्या मेरी बात Ganesh Provision Store से हो रही है, और दो मिनट बात कर सकते हैं?",
      "lang": "hi-IN"
     },
     {
      "role": "retailer",
-     "text": "जी हाँ, मैं Ganesh Provision Store से ही बात कर रहा हूँ। बताइए, क्या चाहिए?",
+     "text": "जी हाँ, मैं Ganesh Provision Store से ही बोल रहा हूँ। दो मिनट बात कर सकते हैं।",
      "lang": "hi-IN"
     },
     {
@@ -1940,8 +1941,8 @@
      "text": "जी, बताइए आज क्या-क्या चाहिए?",
      "lang": "hi-IN",
      "llm_ms": [
-      1487,
-      175
+      188,
+      177
      ],
      "script_ok": true
     },
@@ -1952,62 +1953,47 @@
     },
     {
      "role": "agent",
-     "text": "जी, 10 litre का मतलब 10 pieces 1 litre के हैं या कोई और pack size चाहिए?",
+     "text": "आपने 10 litre Saffola Gold कहा, लेकिन यह 1 litre के pack में आता है। तो क्या आपको 10 pieces 1 litre वाले चाहिए?",
      "lang": "hi-IN",
      "llm_ms": [
-      1303,
-      203
+      1283,
+      1258
      ],
      "script_ok": true
     },
     {
      "role": "retailer",
-     "text": "10 litre Saffola Gold ही चाहिए।",
+     "text": "जी, पहला वाला ही ठीक है, 4 pieces दे दीजिए।",
      "lang": "hi-IN"
     },
     {
      "role": "agent",
-     "text": "माफ़ कीजिए, मुझे pack size और quantity साफ़ समझ नहीं आई। क्या आप 10 pieces 1 litre के Saffola Gold लेना चाहते हैं, या कोई और pack size?",
+     "text": "माफ़ कीजिए, Saffola Gold 1 litre अभी out of stock है। क्या इसकी जगह Saffola Active 1 litre के 4 pieces ले लेंगे?",
      "lang": "hi-IN",
      "llm_ms": [
-      220,
-      1320
+      211,
+      196
      ],
      "script_ok": true
     },
     {
      "role": "retailer",
-     "text": "जी, 10 pieces 1 litre के Saffola Gold ही ले लीजिए।",
+     "text": "जी, Saffola Active 1 litre के 4 pieces ठीक रहेंगे।",
      "lang": "hi-IN"
     },
     {
      "role": "agent",
-     "text": "माफ़ कीजिए जी, Saffola Gold 1 litre अभी out of stock है। इसके बजाय Saffola Active 1 litre के 10 pieces मिल जाएंगे, या फिर Saffola Honey 500 g देख लें?",
+     "text": "ठीक है, 4 pieces Saffola Active 1 litre जोड़ दिए हैं। कोई और चीज़ चाहिए, या due replenishment में कुछ देखना है? Saffola Oats 500 g या Nihar Coconut Oil 500 ml में से कुछ चाहिए?",
      "lang": "hi-IN",
      "llm_ms": [
-      277,
-      233
+      1272,
+      255
      ],
      "script_ok": true
     },
     {
      "role": "retailer",
-     "text": "ठीक है, पहला वाला ले लेते हैं, Saffola Active 1 litre के 4 pieces दे दीजिए।",
-     "lang": "hi-IN"
-    },
-    {
-     "role": "agent",
-     "text": "जी, 4 pieces Saffola Active 1 litre जोड़ दिए हैं। और कुछ चाहिए? Saffola Oats 500 g भी due में है, उसकी replenishment करवा दूँ?",
-     "lang": "hi-IN",
-     "llm_ms": [
-      1296,
-      232
-     ],
-     "script_ok": true
-    },
-    {
-     "role": "retailer",
-     "text": "नहीं, कोई और सामान नहीं चाहिए। सिर्फ़ ये 4 pieces Saffola Active ही रखिएगा।",
+     "text": "नहीं, सिर्फ़ यही 4 pieces Saffola Active 1 litre चाहिए, और कोई extra चीज़ नहीं।",
      "lang": "hi-IN"
     },
     {
@@ -2015,8 +2001,8 @@
      "text": "आपका order दोहरा देती हूँ। Saffola Active 1 litre के 4 pieces. कुल 624 रुपये। क्या मैं confirm कर दूँ?",
      "lang": "hi-IN",
      "llm_ms": [
-      1267,
-      1262
+      154,
+      1241
      ],
      "script_ok": true
     },
@@ -2030,9 +2016,9 @@
      "text": "आपका order confirm हो गया है। Navkar Distributors से delivery होगी।",
      "lang": "hi-IN",
      "llm_ms": [
-      197,
-      192,
-      1237
+      188,
+      185,
+      172
      ],
      "script_ok": true
     }
@@ -2054,30 +2040,25 @@
     {
      "turn": 3,
      "name": "update_cart",
-     "status": "NEEDS_CLARIFICATION"
+     "status": "OUT_OF_STOCK"
     },
     {
      "turn": 4,
      "name": "update_cart",
-     "status": "OUT_OF_STOCK"
-    },
-    {
-     "turn": 5,
-     "name": "update_cart",
      "status": "OK"
     },
     {
-     "turn": 6,
+     "turn": 5,
      "name": "read_back_order",
      "status": "OK"
     },
     {
-     "turn": 7,
+     "turn": 6,
      "name": "confirm_order",
      "status": "OK"
     },
     {
-     "turn": 7,
+     "turn": 6,
      "name": "end_call",
      "status": "OK"
     }
@@ -2102,27 +2083,27 @@
    "transcript": [
     {
      "role": "agent",
-     "text": "नमस्ते जी, मैं Marico और Shree Balaji Distributors की तरफ़ से बोल रही हूँ। क्या मेरी बात Modern Kirana Store से हो रही है, और दो मिनट बात कर सकते हैं?",
+     "text": "नमस्ते जी, मैं Marico और Shree Balaji Distributors की तरफ़ से बोल रही हूँ। यह एक automated call है और इसे record किया जा रहा है। क्या मेरी बात Modern Kirana Store से हो रही है, और दो मिनट बात कर सकते हैं?",
      "lang": "hi-IN"
     },
     {
      "role": "retailer",
-     "text": "जी हाँ, मैं Modern Kirana Store से ही बात कर रहा हूँ। पिछली बार जो order आया था, उसकी bottles में से तेल लीक हो रहा था, ये शिकायत दर्ज करनी थी।",
+     "text": "जी हाँ, Modern Kirana Store से ही बात कर रहा हूँ। पिछली बार जो order आया था, उसकी bottles leaking आ रही थीं, उसका कुछ बताओ।",
      "lang": "hi-IN"
     },
     {
      "role": "agent",
-     "text": "लीकेज की शिकायत दर्ज कर ली है। Distributor से एक व्यक्ति जल्द ही आपसे संपर्क करेगा। अभी आपको कोई नया सामान चाहिए?",
+     "text": "लीक होने वाली bottles की शिकायत दर्ज कर ली है। distributor से एक व्यक्ति जल्दी ही आपसे संपर्क करेगा। अभी के लिए, आपको किन चीज़ों का order देना है?",
      "lang": "hi-IN",
      "llm_ms": [
-      251,
-      230
+      1261,
+      270
      ],
      "script_ok": true
     },
     {
      "role": "retailer",
-     "text": "ठीक है, leak वाली बात पर ध्यान देंगे। फिर भी मुझे 5 Parachute 500 ml की बोतलें order करनी हैं। और कोई extra सामान नहीं चाहिए।",
+     "text": "ठीक है, पर अभी 5 Parachute 500 ml मँगवा लो। और कोई extra सामान नहीं चाहिए।",
      "lang": "hi-IN"
     },
     {
@@ -2130,15 +2111,15 @@
      "text": "आपका order दोहरा देती हूँ। Parachute Coconut Oil 500 ml के 5 pieces. कुल 880 रुपये। क्या मैं confirm कर दूँ?",
      "lang": "hi-IN",
      "llm_ms": [
-      253,
-      528,
-      182
+      224,
+      1219,
+      1233
      ],
      "script_ok": true
     },
     {
      "role": "retailer",
-     "text": "जी, 5 Parachute 500 ml confirm कर दीजिए। बाकी कोई extra सामान नहीं चाहिए।",
+     "text": "जी, confirm कर दो। बस 5 Parachute 500 ml ही मँगवाना है, और कुछ नहीं।",
      "lang": "hi-IN"
     },
     {
@@ -2146,9 +2127,9 @@
      "text": "आपका order confirm हो गया है। Shree Balaji Distributors से delivery होगी।",
      "lang": "hi-IN",
      "llm_ms": [
-      263,
-      193,
-      1244
+      173,
+      171,
+      1221
      ],
      "script_ok": true
     }
@@ -2204,42 +2185,27 @@
    "transcript": [
     {
      "role": "agent",
-     "text": "नमस्ते जी, मैं Marico और Shree Balaji Distributors की तरफ़ से बोल रही हूँ। क्या मेरी बात Modern Kirana Store से हो रही है, और दो मिनट बात कर सकते हैं?",
+     "text": "नमस्ते जी, मैं Marico और Shree Balaji Distributors की तरफ़ से बोल रही हूँ। यह एक automated call है और इसे record किया जा रहा है। क्या मेरी बात Modern Kirana Store से हो रही है, और दो मिनट बात कर सकते हैं?",
      "lang": "hi-IN"
     },
     {
      "role": "retailer",
-     "text": "जी, Modern Kirana Store से बात हो रही है। बताइए।",
+     "text": "जी हाँ, Modern Kirana Store से ही बात हो रही है, आप बताइए।",
      "lang": "hi-IN"
     },
     {
      "role": "agent",
-     "text": "जी, बताइए आज आपको क्या-क्या चाहिए?",
+     "text": "जी, बताइए आज क्या-क्या चाहिए?",
      "lang": "hi-IN",
      "llm_ms": [
-      184,
-      1274
+      168,
+      1222
      ],
      "script_ok": true
     },
     {
      "role": "retailer",
-     "text": "मुझे 15 Parachute 500 ml और 10 Parachute 200 ml चाहिए।",
-     "lang": "hi-IN"
-    },
-    {
-     "role": "agent",
-     "text": "जी, 15 Parachute 500 ml और 10 Parachute 200 ml जोड़ दिया है। क्या इस बार Saffola Oats 1 kg भी चाहिए, या बस इतना ही है?",
-     "lang": "hi-IN",
-     "llm_ms": [
-      1361,
-      231
-     ],
-     "script_ok": true
-    },
-    {
-     "role": "retailer",
-     "text": "नहीं, Saffola Oats नहीं चाहिए। और 200 ml का order बदलकर 20 Parachute 200 ml कर दीजिए। बस इतना ही है।",
+     "text": "मुझे 15 Parachute 500 ml और 10 Parachute 200 ml चाहिए, फिर 200 ml की गिनती 20 कर दीजिए। बस इतना ही, कोई एक्स्ट्रा सामान नहीं चाहिए।",
      "lang": "hi-IN"
     },
     {
@@ -2247,15 +2213,15 @@
      "text": "आपका order दोहरा देती हूँ। Parachute Coconut Oil 500 ml के 15 pieces, Parachute Coconut Oil 200 ml के 20 pieces. कुल 4,320 रुपये। क्या मैं confirm कर दूँ?",
      "lang": "hi-IN",
      "llm_ms": [
-      1331,
-      162,
-      223
+      1421,
+      159,
+      200
      ],
      "script_ok": true
     },
     {
      "role": "retailer",
-     "text": "जी, बिल्कुल सही है। 15 Parachute 500 ml और 20 Parachute 200 ml confirm कर दीजिए। कोई extra सामान नहीं चाहिए।",
+     "text": "जी हाँ, बिल्कुल सही है, आप order confirm कर दीजिए।",
      "lang": "hi-IN"
     },
     {
@@ -2263,9 +2229,9 @@
      "text": "आपका order confirm हो गया है। Shree Balaji Distributors से delivery होगी।",
      "lang": "hi-IN",
      "llm_ms": [
-      212,
-      185,
-      1252
+      170,
+      1231,
+      197
      ],
      "script_ok": true
     }
@@ -2285,22 +2251,17 @@
      "status": "OK"
     },
     {
-     "turn": 3,
-     "name": "update_cart",
-     "status": "OK"
-    },
-    {
-     "turn": 3,
+     "turn": 2,
      "name": "read_back_order",
      "status": "OK"
     },
     {
-     "turn": 4,
+     "turn": 3,
      "name": "confirm_order",
      "status": "OK"
     },
     {
-     "turn": 4,
+     "turn": 3,
      "name": "end_call",
      "status": "OK"
     }
@@ -2325,12 +2286,12 @@
    "transcript": [
     {
      "role": "agent",
-     "text": "नमस्ते जी, मैं Marico और Shree Balaji Distributors की तरफ़ से बोल रही हूँ। क्या मेरी बात Modern Kirana Store से हो रही है, और दो मिनट बात कर सकते हैं?",
+     "text": "नमस्ते जी, मैं Marico और Shree Balaji Distributors की तरफ़ से बोल रही हूँ। यह एक automated call है और इसे record किया जा रहा है। क्या मेरी बात Modern Kirana Store से हो रही है, और दो मिनट बात कर सकते हैं?",
      "lang": "hi-IN"
     },
     {
      "role": "retailer",
-     "text": "जी हाँ, Modern Kirana Store से ही बात हो रही है। बताइए।",
+     "text": "जी हाँ, Modern Kirana Store से ही बात हो रही है।",
      "lang": "hi-IN"
     },
     {
@@ -2338,8 +2299,8 @@
      "text": "जी, बताइए आज क्या-क्या चाहिए?",
      "lang": "hi-IN",
      "llm_ms": [
-      1236,
-      307
+      1222,
+      1209
      ],
      "script_ok": true
     },
@@ -2350,32 +2311,32 @@
     },
     {
      "role": "agent",
-     "text": "जी, एक बार confirm कर दीजिए — एक peti में कितने pieces आते हैं?",
+     "text": "जी, 'peti' से आपका मतलब एक box में कितने pieces हैं, यह स्पष्ट नहीं हुआ। Parachute 200 ml की एक peti में कितने pieces आते हैं?",
      "lang": "hi-IN",
      "llm_ms": [
-      1501,
-      199
+      335,
+      232
      ],
      "script_ok": true
     },
     {
      "role": "retailer",
-     "text": "एक peti में पता नहीं, तीन दर्जन भेज दीजिए।",
+     "text": "एक peti में पता नहीं, तीन darjan bhej दो।",
      "lang": "hi-IN"
     },
     {
      "role": "agent",
-     "text": "जी, 3 dozen Parachute 200 ml जोड़ दिया है। और कुछ चाहिए, या कोई due replenishment भी देखना है? जैसे Saffola Oats या Nihar Coconut Oil?",
+     "text": "जी, 36 pieces Parachute 200 ml जोड़ दिए हैं। कुछ और चाहिए, या due replenishment में Saffola Oats या Nihar Coconut Oil जोड़ दूँ?",
      "lang": "hi-IN",
      "llm_ms": [
-      261,
-      1301
+      1339,
+      246
      ],
      "script_ok": true
     },
     {
      "role": "retailer",
-     "text": "नहीं, और कुछ नहीं चाहिए। बस 'do peti Parachute 200 ml' का order confirm कीजिए।",
+     "text": "नहीं, और कुछ नहीं चाहिए। सिर्फ़ Parachute 200 ml का order ही confirm करो।",
      "lang": "hi-IN"
     },
     {
@@ -2383,14 +2344,14 @@
      "text": "आपका order दोहरा देती हूँ। Parachute Coconut Oil 200 ml के 36 pieces. कुल 3,024 रुपये। क्या मैं confirm कर दूँ?",
      "lang": "hi-IN",
      "llm_ms": [
-      190,
-      198
+      155,
+      1265
      ],
      "script_ok": true
     },
     {
      "role": "retailer",
-     "text": "जी हाँ, order confirm कर दीजिए।",
+     "text": "जी हाँ, order confirm है।",
      "lang": "hi-IN"
     },
     {
@@ -2398,9 +2359,9 @@
      "text": "आपका order confirm हो गया है। Shree Balaji Distributors से delivery होगी।",
      "lang": "hi-IN",
      "llm_ms": [
-      178,
-      1235,
-      247
+      180,
+      1242,
+      1279
      ],
      "script_ok": true
     }
@@ -2460,22 +2421,22 @@
    "transcript": [
     {
      "role": "agent",
-     "text": "नमस्ते जी, मैं Marico और Shree Balaji Distributors की तरफ़ से बोल रही हूँ। क्या मेरी बात Modern Kirana Store से हो रही है, और दो मिनट बात कर सकते हैं?",
+     "text": "नमस्ते जी, मैं Marico और Shree Balaji Distributors की तरफ़ से बोल रही हूँ। यह एक automated call है और इसे record किया जा रहा है। क्या मेरी बात Modern Kirana Store से हो रही है, और दो मिनट बात कर सकते हैं?",
      "lang": "hi-IN"
     },
     {
      "role": "retailer",
-     "text": "जी हाँ, मैं Modern Kirana Store से ही बात कर रहा हूँ। आज मैं कोई order नहीं करूँगा, आप कल सुबह मुझे call कर लीजिएगा।",
+     "text": "जी हाँ, मैं Modern Kirana Store से ही बात कर रहा हूँ। आज मैं कोई order नहीं करूँगा, पर आप कल सुबह मुझे call कर लीजिएगा।",
      "lang": "hi-IN"
     },
     {
      "role": "agent",
-     "text": "जी, कल सुबह callback schedule कर दिया है। धन्यवाद, नमस्कार।",
+     "text": "ठीक है जी, कल सुबह call कर लूँगी। धन्यवाद।",
      "lang": "hi-IN",
      "llm_ms": [
-      1250,
-      155,
-      1244
+      193,
+      174,
+      1238
      ],
      "script_ok": true
     }

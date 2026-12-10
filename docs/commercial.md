@@ -25,7 +25,7 @@ The case rests on recovered orders more than on the per-call saving. Cost exclud
 - Treat the calls as promotional (140-series) until counsel confirms otherwise. We could not confirm that an FMCG company may use the 1600/1601 service series.
 - Declare auto-dialled and AI-voice campaigns and numbers to the telecom provider first.
 - The TCCCPR Third Amendment (reported dated 18 September 2026) reportedly acts on 3 unique complaints in 10 days for AI-flagged numbers. Its commencement date is unconfirmed.
-- DPDP: recorded consent, recording disclosure, purpose limits, instant opt-out. The greeting must disclose that the call is automated and recorded before any real pilot.
+- DPDP: recorded consent, recording disclosure, purpose limits, instant opt-out. Every greeting in the prototype already says the call is automated and recorded.
 
 These TRAI points come from secondary reporting, not the gazette.
 

@@ -119,7 +119,8 @@ def header(slide, kicker, title, dark=False):
 
 def footer(slide, label, n, total, dark=False):
     color = PALE if dark else SLATE
-    text(slide, 0.6, 7.03, 9, 0.3, f"Marico Saathi  ·  {label}", 10, color)
+    text(slide, 0.6, 7.03, 4, 0.3, f"Marico Saathi  ·  {label}", 10, color)
+    text(slide, 4.17, 7.03, 5.0, 0.3, "Yogendra Patel : 2025201098", 10, color, align=PP_ALIGN.CENTER)
     text(slide, 11.73, 7.03, 1.0, 0.3, f"{n} / {total}", 10, color, align=PP_ALIGN.RIGHT)
 
 
@@ -131,6 +132,7 @@ def background(slide, color):
 
 def style_chart(chart, colors, number_format='0', label_color=INK, show_legend=False, font_size=12):
     chart.has_legend = show_legend
+    chart.has_title = False
     chart.font.name = FONT
     chart.font.size = Pt(font_size)
     chart.font.color.rgb = SLATE
@@ -222,7 +224,7 @@ def s_cover(deck, f, n, total):
              ("6", "safety gates\nenforced in code"),
              (f"{f['passed']}/{f['scenarios']}", "test scenarios passed\nin the last live run"),
              ("93", "automated tests\npassing")]
-    w, gap, x0 = 2.3, 0.15, 0.7
+    w, gap, x0 = 2.29, 0.15, 0.7
     for i, (big, small) in enumerate(stats):
         x = x0 + i * (w + gap)
         c = card(s, x, 3.75, w, 1.45, INK_2, radius=0.1)
@@ -231,7 +233,7 @@ def s_cover(deck, f, n, total):
 
     steps = ["Plan the call", "Greet & verify", "Discover needs", "Build the cart", "Recommend", "Read back",
              "Confirm & push"]
-    cw, x = 1.84, 0.7
+    cw, x = 1.78, 0.7
     for i, step in enumerate(steps):
         shape = MSO_SHAPE.PENTAGON if i == 0 else MSO_SHAPE.CHEVRON
         c = box(s, x + i * (cw - 0.08), 5.6, cw, 0.62, GREEN if i % 2 == 0 else RGBColor(0x0B, 0x66, 0x54), None,
@@ -254,7 +256,7 @@ def s_architecture(deck, f, n, total):
 
     y, h = 1.55, 1.5
     blocks = [
-        (0.6, 2.0, INK, WHITE, PALE, "Retailer", ["Phone or browser", "Push-to-talk; speaks any of", "10 languages"]),
+        (0.6, 2.0, INK, WHITE, PALE, "Retailer", ["Phone or browser", "Push-to-talk", "Any of 10 languages"]),
         (3.05, 2.75, CARD, INK, SLATE, "Voice layer",
          ["Sarvam saaras:v4 speech-to-text", "Sarvam bulbul:v3 voices", "Fallback: browser speech, typing"]),
         (6.25, 3.0, GREEN, WHITE, GREEN_TINT, "Agent engine",
@@ -266,8 +268,8 @@ def s_architecture(deck, f, n, total):
         card(s, x, y, w, h, fill, LINE if fill == CARD else None)
         text(s, x + 0.2, y + 0.15, w - 0.4, 0.4, title, 16, CORAL if title.startswith("6") else tc, True)
         text(s, x + 0.2, y + 0.55, w - 0.4, 0.9, lines, 12, sc if fill != CARD else SLATE, spacing=1)
-    for x in (2.66, 5.86, 9.31):
-        arrow(s, x, y + 0.55, 0.33, 0.4, MSO_SHAPE.LEFT_RIGHT_ARROW, SLATE)
+    for x in (2.63, 5.83, 9.28):
+        arrow(s, x, y + 0.6, 0.4, 0.3, MSO_SHAPE.LEFT_RIGHT_ARROW, SLATE)
 
     arrow(s, 11.0, 3.12, 0.4, 0.3, MSO_SHAPE.DOWN_ARROW, SLATE)
     card(s, 0.6, 3.5, 12.13, 1.5, GREEN_TINT)
@@ -284,7 +286,7 @@ def s_architecture(deck, f, n, total):
         text(s, x + 0.12, 4.07, mw - 0.24, 0.75, [[(name, {"bold": True, "size": 13})], [(what, {"color": SLATE})]],
              11.5, spacing=0, anchor=MSO_ANCHOR.MIDDLE)
 
-    arrow(s, 6.47, 5.07, 0.4, 0.3, MSO_SHAPE.UP_DOWN_ARROW, SLATE)
+    arrow(s, 6.54, 5.03, 0.26, 0.4, MSO_SHAPE.UP_DOWN_ARROW, SLATE)
     card(s, 0.6, 5.45, 12.13, 1.2, GOLD_TINT)
     text(s, 0.85, 5.55, 11.6, 0.35, [[("Data & integrations", {"bold": True, "color": RGBColor(0x9A, 0x62, 0x00),
                                                                "size": 15})]], 12)
@@ -423,9 +425,9 @@ def s_integrations(deck, f, n, total):
         y = 1.55 + i * 1.02
         card(s, 0.6, y, 7.0, 0.92, CARD)
         badge(s, 0.78, y + 0.22, 0.48, num, GREEN, size=14)
-        text(s, 1.45, y + 0.08, 6.0, 0.35, title, 14, INK, True)
-        text(s, 1.45, y + 0.42, 6.0, 0.45, [[(today, {"color": SLATE}), ("   " + nxt, {"color": GREEN, "bold": True})]],
-             11.5, spacing=0)
+        text(s, 1.45, y + 0.06, 6.0, 0.33, title, 14, INK, True)
+        text(s, 1.45, y + 0.39, 6.0, 0.5, [[(today, {"color": SLATE})], [(nxt, {"color": GREEN, "bold": True})]],
+             11, spacing=0)
 
     p, stock = f["p"], f["stock"]
     lines = [(p["P001"], 15, "retailer_request"), (p["P006"], 10, "cross_sell")]
@@ -437,19 +439,20 @@ def s_integrations(deck, f, n, total):
             '  "language": "hi-IN",',
             '  "lines": [']
     for i, (pr, q, src) in enumerate(lines):
-        code += [f'    {{"sku_id": "{pr.sku}", "pack": "{pr.pack}", "qty_units": {q},',
-                 f'     "unit_price": {pr.price:.0f}, "line_value": {pr.price * q:.0f},',
+        code += [f'    {{"sku_id": "{pr.sku}", "pack": "{pr.pack}",',
+                 f'     "qty_units": {q}, "unit_price": {pr.price:.0f},',
+                 f'     "line_value": {pr.price * q:.0f},',
                  f'     "source": "{src}"}}' + ("," if i == 0 else "")]
     code += ['  ],',
              f'  "total_value": {total_value:.0f},',
              '  "credit_check": "CLEAR",',
              '  "confirmation_status": "CONFIRMED",',
-             '  "confirmation_utterance": "Haan, confirm kar dijiye",',
+             '  "confirmation_utterance": "Haan, confirm kar do",',
              '  "oms_ack_id": "ACK-78C57F7A"',
              '}']
     text(s, 7.95, 1.55, 4.8, 0.35, "Structured order record sent to the OMS", 14, INK, True)
     c = card(s, 7.95, 1.95, 4.78, 4.45, INK, radius=0.04)
-    fill_frame(c.text_frame, code, 10.5, PALE, font=MONO, spacing=0, margin=0.2)
+    fill_frame(c.text_frame, code, 10.5, PALE, font=MONO, spacing=0, margin=0.18, anchor=MSO_ANCHOR.MIDDLE)
     text(s, 7.95, 6.48, 4.78, 0.45, "Every line carries its source, so uplift from cross-sell and upsell is "
                                     "measurable per call.", 11, SLATE, spacing=0)
     footer(s, "Solution", n, total)
@@ -479,11 +482,11 @@ def sc_roadmap(deck, f, n, total):
                                     "outlet; stable escalation rate", "Cost to serve and field time freed, "
                                     "tracked monthly"]),
     ]
-    lx, lw, cw, gap = 0.6, 1.55, 2.66, 0.1
+    lx, lw, cw, gap = 0.6, 1.45, 2.57, 0.1
     xs = [lx + lw + gap + i * (cw + gap) for i in range(4)]
     for i, (name, when) in enumerate(stages):
         shape = MSO_SHAPE.PENTAGON if i == 0 else MSO_SHAPE.CHEVRON
-        c = box(s, xs[i] - (0.12 if i else 0), 1.55, cw + (0.12 if i else 0) + 0.1, 0.66,
+        c = box(s, xs[i] - (0.14 if i else 0), 1.55, cw + (0.14 if i else 0), 0.66,
                 SLATE if i == 0 else (GREEN if i < 3 else GOLD), None, shape)
         fill_frame(c.text_frame, [[(name, {"bold": True, "size": 15}), ("  " + when, {"size": 12})]], 14, WHITE,
                    align=PP_ALIGN.CENTER, anchor=MSO_ANCHOR.MIDDLE)
@@ -509,8 +512,8 @@ def sc_roadmap(deck, f, n, total):
 def sc_sizing(deck, f, n, total):
     s = blank(deck)
     z, i = f["case"]["sizing"], f["case"]["impact"]
-    header(s, "Scalability approach", f"5 lakh calls a day needs about {z['burst_concurrency']:,} concurrent lines "
-                                      "at peak")
+    header(s, "Scalability approach", f"5 lakh calls a day needs about {round(z['burst_concurrency'], -2):,} "
+                                      "concurrent lines at peak")
     order = ["10:00-12:00", "12:00-14:00", "15:00-17:00", "17:00-19:00"]
     shares = {w: f["windows"].get(w, 0) / sum(f["windows"].values()) for w in order}
     calls, minutes = z["connected_calls_per_day"], 2.5
@@ -560,8 +563,7 @@ def sc_sizing(deck, f, n, total):
 
 def sc_architecture(deck, f, n, total):
     s = blank(deck)
-    header(s, "Scalability approach", "A production architecture that adds geographies, languages and distributors "
-                                      "as configuration")
+    header(s, "Scalability approach", "New regions, languages and distributors plug in as configuration")
     layers = [
         ("Campaign orchestrator", "Kafka / Pub/Sub · planner priority, local calling windows, retries, opt-outs"),
         ("Telephony", "SIP trunks from Indian carriers · declared numbers · answering-machine detection"),
@@ -576,9 +578,9 @@ def sc_architecture(deck, f, n, total):
         y = 1.55 + k * (lh + 0.08)
         highlight = name == "Decision services"
         card(s, 0.6, y, lw, lh, GREEN if highlight else CARD, radius=0.15)
-        text(s, 0.78, y, 1.75, lh, name, 12.5, WHITE if highlight else INK, True, anchor=MSO_ANCHOR.MIDDLE,
+        text(s, 0.78, y, 1.9, lh, name, 12.5, WHITE if highlight else INK, True, anchor=MSO_ANCHOR.MIDDLE,
              spacing=0)
-        text(s, 2.5, y, lw - 2.05, lh, what, 11, GREEN_TINT if highlight else SLATE, anchor=MSO_ANCHOR.MIDDLE,
+        text(s, 2.72, y, lw - 2.25, lh, what, 11, GREEN_TINT if highlight else SLATE, anchor=MSO_ANCHOR.MIDDLE,
              spacing=0)
     side = [("Data", "Redis live sessions\n\nPostgres orders\n\nWarehouse analytics", INK),
             ("Quality", "LLM judge on every call\n\nHuman sampling\n\nDashboards & alerts", CORAL)]

@@ -89,3 +89,15 @@ Entries are in the order the work happened.
 - Call screen: searchable shop list with demo shortcuts, progress steps, live order, "Try saying" chips, tap-to-talk, plain-English activity feed (technical detail folded away), result card with order slip.
 - Checked in headless Edge with the live model: full order, Do-Not-Call block, all screens, 390 px phone width, and voice input through a fake microphone (4.8 s from end of speech to spoken reply).
 - 93 offline tests pass.
+
+## 13. Submission decks (2026-12-10)
+- Replaced the 13-slide table deck with the two decks the submission asks for: `Marico_Saathi_Solution.pptx` (5 slides: overview, architecture, call logic, tech stack, integrations) and `Marico_Saathi_Scalability.pptx` (3 slides: staged roadmap, 5-lakh sizing, production architecture). PDF copies exported through PowerPoint.
+- Still built by `deck/build_deck.py` with python-pptx (no Node here). Native charts; diagrams are editable shapes. Figures come from the workbook, `app/business.py` and `docs/scorecard.json`.
+- Concurrency by calling window uses the dataset's own window preferences (12/29/19/40%).
+- Pilot and regional outlet counts and the stage gates (e.g. order accuracy 99%+) are proposals, labelled as such on the slide.
+- Checked by rendering every slide through PowerPoint; both decks pass the OOXML validator.
+
+## 13. Call disclosure
+- The greeting now says the call is automated and being recorded, in all 11 languages, before the identity question. A test checks every language.
+- Note: the prototype stores the text transcript of a call, not the audio.
+- The translated sentences should be checked by native speakers along with the other fixed lines.

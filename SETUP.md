@@ -24,7 +24,7 @@ To use Gemini instead, set `LLM_PROVIDER=gemini` and `GEMINI_API_KEY`.
 ## Test
 - `python -m pytest`: offline, uses a scripted model.
 - `python -m app.sim.scenario_runner --repeat 3`: live, uses Sarvam credits. Writes `docs/scorecard.json`.
-- `python deck/build_deck.py`: rebuilds `deck/Marico_Saathi.pptx`.
+- `python deck/build_deck.py`: rebuilds the submission decks, `deck/Marico_Saathi_Solution.pptx` (5 slides) and `deck/Marico_Saathi_Scalability.pptx` (3 slides). PDF copies sit next to them.
 
 ## Docs
 - [Architecture and scale](docs/architecture.md)
