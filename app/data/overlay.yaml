@@ -1,0 +1,25 @@
+# SYNTHETIC ASSUMPTIONS. Nothing in this file comes from the Marico workbook.
+distributors:
+  D001: Shree Balaji Distributors
+  D002: Sri Murugan Agencies
+  D003: Gupta Trading Company
+  D004: Lakshmi Enterprises
+  D005: Navkar Distributors
+  D006: Sai Krishna Agencies
+  D007: Mahavir Sales Corporation
+  D008: Annapurna Distributors
+  D009: Jai Ambe Marketing
+  D010: Eastern Trade Links
+# Retailers not listed are CLEAR.
+credit_status: {}
+colours:
+  P001: [blue, neela, नीला]
+  P002: [blue, neela, नीला]
+  P003: [blue, neela, नीला]
+  P004: [purple, violet, jamuni]
+  P005: [green, hara, हरा]
+  P006: [gold, golden, sunehra]
+  P007: [gold, golden, sunehra]
+  P008: [red, lal, लाल]
+  P017: [white, safed]
+  P018: [white, safed]

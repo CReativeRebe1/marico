@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic>=2
+openpyxl
+PyYAML
+rapidfuzz
+httpx
+python-dotenv>=1.0
+google-genai
+python-pptx
+pytest

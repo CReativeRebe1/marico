@@ -1,0 +1,5 @@
+.env
+__pycache__/
+*.db
+web/audio/
+.pytest_cache/
